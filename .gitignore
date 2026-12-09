@@ -1,0 +1,7 @@
+*.asv
+*.autosave
+*.slxc
+slprj/
+matlab/*.mat
+matlab/*.fig
+*.m~
